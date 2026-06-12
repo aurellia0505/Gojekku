@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gojekku — UI/UX Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-dot"></span>Gojekku
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#empathize">Empathize</a></li>
+        <li><a href="#define">Define</a></li>
+        <li><a href="#ideate">Ideate</a></li>
+        <li><a href="#prototype">Prototype</a></li>
+        <li><a href="#test">Test</a></li>
+        <li><a href="#footer" class="nav-cta">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-prism"></div>
+    <div class="hero-prism hero-prism--2"></div>
+    <div class="hero-prism hero-prism--3"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>UI/UX Case Study — 2025
+      </div>
+      <h1 class="hero-title">
+        Gojekku<br />
+        <span class="title-outline">Perjalanan Lebih</span><br />
+        <span class="title-gradient">Cerdas &amp; Aman</span>
+      </h1>
+      <p class="hero-desc">
+        Sebuah studi kasus desain pengalaman pengguna untuk aplikasi ojek online
+        dan pemesanan tiket yang mengutamakan kecepatan, keamanan, dan kemudahan
+        aksesibilitas bagi seluruh lapisan masyarakat.
+      </p>
+      <div class="hero-actions">
+        <a href="#overview" class="btn btn-primary">
+          Lihat Case Study
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3L13 8L8 13M3 8H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#prototype" class="btn btn-ghost">Lihat Prototype</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Tahap Design Thinking</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">8+</span>
+          <span class="stat-label">User Interview</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">Hi-Fi</span>
+          <span class="stat-label">Prototype</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="crystal-card">
+        <div class="crystal-card__inner">
+          <div class="crystal-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="20" stroke="#00B4D8" stroke-width="2" stroke-dasharray="4 3"/>
+              <path d="M24 14L30 24H18L24 14Z" fill="#00B4D8" opacity="0.8"/>
+              <path d="M24 34L18 24H30L24 34Z" fill="#003D9B" opacity="0.9"/>
+              <circle cx="24" cy="24" r="3" fill="#E8F4FD"/>
+            </svg>
+          </div>
+          <p class="crystal-label">Design Thinking</p>
+          <div class="crystal-steps">
+            <span>Empathize</span>
+            <span>Define</span>
+            <span>Ideate</span>
+            <span>Prototype</span>
+            <span>Test</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== OVERVIEW ===== -->
+  <section id="overview" class="section">
+    <div class="container">
+      <div class="section-eyebrow">
+        <span class="eyebrow-dot"></span>Overview
+      </div>
+      <div class="overview-grid">
+        <div class="overview-text">
+          <h2 class="section-title">Mengapa <span class="text-gradient">Gojekku</span>?</h2>
+          <p class="section-desc">
+            Di era mobilitas yang menuntut kecepatan, transportasi yang efisien telah menjadi
+            kebutuhan dasar kehidupan sehari-hari. Gojekku hadir untuk menjawab tantangan
+            tersebut dengan menyederhanakan perjalanan Anda, memberikan rasa aman, dan
+            memastikan Anda sampai ke tujuan dengan pengalaman yang mulus.
+          </p>
+          <p class="section-desc">
+            Gojekku hadir sebagai solusi inklusif yang dirancang khusus untuk meruntuhkan
+            batasan tersebut, memberdayakan setiap pengguna agar dapat menikmati ekosistem
+            transportasi digital tanpa hambatan teknis.
+          </p>
+        </div>
+        <div class="overview-cards">
+          <div class="info-card glass-card reveal">
+            <div class="info-card__icon">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3L25 8.5V14C25 19.5 19.5 24 14 25.5C8.5 24 3 19.5 3 14V8.5L14 3Z" stroke="#00B4D8" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 14L13 17L18 11" stroke="#00B4D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Identifikasi Masalah</h3>
+            <p>Pengguna kesulitan menemukan transportasi yang andal, aman, dan terintegrasi dalam satu platform.</p>
+          </div>
+          <div class="info-card glass-card reveal">
+            <div class="info-card__icon">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" stroke="#00B4D8" stroke-width="1.8"/><path d="M14 9V14L17 17" stroke="#00B4D8" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Design Goals</h3>
+            <p>Menciptakan antarmuka yang intuitif, responsif, dan inklusif dengan alur pemesanan yang minimal dan efisien.</p>
+          </div>
+          <div class="info-card glass-card reveal">
+            <div class="info-card__icon">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M5 14H23M14 5L23 14L14 23" stroke="#00B4D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Solusi</h3>
+            <p>Platform terpadu yang menggabungkan ojek online dan pemesanan tiket dengan UX yang meminimalkan friksi pengguna.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EMPATHIZE ===== -->
+  <section id="empathize" class="section section--dark">
+    <div class="container">
+      <div class="section-eyebrow light">
+        <span class="eyebrow-dot"></span>Tahap 01 — Empathize
+      </div>
+      <h2 class="section-title light">Memahami <span class="text-gradient">Pengguna</span></h2>
+      <p class="section-desc light center">
+        Kami melakukan wawancara mendalam dan observasi langsung untuk memahami kebutuhan,
+        frustrasi, dan harapan pengguna terhadap layanan transportasi online.
+      </p>
+
+      <div class="figma-block reveal">
+        <div class="figma-label">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="#00B4D8"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.3"/></svg>
+          User Persona &amp; Research — Figma
+        </div>
+        <div class="figma-wrapper">
+          <iframe
+            style="border: 1px solid rgba(0,180,216,0.2);"
+            width="800"
+            height="450"
+            src="https://embed.figma.com/design/zfvF3ajqCzy3h1VwJc4WWf/Untitled?node-id=6-2&embed-host=share"
+            allowfullscreen
+            loading="lazy"
+            title="Empathize - User Persona"
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="persona-grid">
+        <div class="persona-card glass-card reveal">
+          <div class="persona-avatar">A</div>
+          <div class="persona-info">
+            <h4>Delia, 21</h4>
+            <p class="persona-role">Mahasiswa Poltekkes</p>
+            <p>"Saya  membutuhkan layanan transportasi yang mudah diakses dan cepat digunakan 
+untuk menunjang aktivitas harian saya yang padat. saya juga mengharapkan adanya tarif 
+yang jelas dan stabil agar tidak membingungkan saat melakukan pemesanan. Selain itu, 
+saya membutuhkan driver yang responsif serta dapat diandalkan, sehingga perjalanan 
+dapat berjalan lancar, aman, dan tidak mengganggu jadwal kuliahnya."</p>
+          </div>
+        </div>
+        <div class="persona-card glass-card reveal">
+          <div class="persona-avatar persona-avatar--2">S</div>
+          <div class="persona-info">
+            <h4>David, 23</h4>
+            <p class="persona-role">Mahasiswa PNM</p>
+            <p>"Saya ingin Membutuhkan sistem pembelian tiket yang resmi dan transparan
+ Ingin informasi lengkap terkait rute, tipe bus, dan fasilitas
+ Membutuhkan kepastian kursi saat perjalanan"</p>
+          </div>
+        </div>
+        <div class="persona-card glass-card reveal">
+          <div class="persona-avatar persona-avatar--3">R</div>
+          <div class="persona-info">
+            <h4>Devi, 21</h4>
+            <p class="persona-role">Karyawati</p>
+            <p>" Membutuhkan layanan transportasi yang dapat dipesan dalam hitungan menit
+saat kondisi darurat di pagi hari, dengan proses pemesanan yang cepat tanpa banyak
+langkah. Hal ini penting karena dalam situasi panik dan terburu-buru, ia tidak memiliki
+banyak waktu untuk navigasi aplikasi yang rumit."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEFINE ===== -->
+  <section id="define" class="section">
+    <div class="container">
+      <div class="section-eyebrow">
+        <span class="eyebrow-dot"></span>Tahap 02 — Define
+      </div>
+      <h2 class="section-title">Problem Statement &amp; <span class="text-gradient">HMW</span></h2>
+
+      <div class="define-layout">
+        <div class="problem-statement glass-card reveal">
+          <div class="ps-tag">Problem Statement</div>
+          <blockquote>
+            "Pengguna layanan transportasi online membutuhkan platform yang andal, aman,
+            dan terintegrasi — namun aplikasi yang ada saat ini memiliki alur yang kompleks,
+            kurang transparan soal keamanan, dan tidak mendukung pemesanan tiket dalam
+            satu ekosistem."
+          </blockquote>
+          <div class="ps-meta">
+            <span>Berdasarkan 8+ wawancara pengguna</span>
+          </div>
+        </div>
+
+        <div class="hmw-grid">
+          <div class="hmw-card reveal">
+            <span class="hmw-tag">HMW 01</span>
+            <p>
+Bagaimana cara menampilkan tarif yang jelas dan konsisten sejak awal agar pengguna tidak mengalami biaya kejutan atau pembatalan sepihak?</p>
+          </div>
+          <div class="hmw-card reveal">
+            <span class="hmw-tag">HMW 02</span>
+            <p>Bagaimana cara membangun sistem yang responsif agar pengguna selalu mendapatkan status pesanan dan posisi driver yang akurat secara real-time?</p>
+          </div>
+          <div class="hmw-card reveal">
+            <span class="hmw-tag">HMW 03</span>
+            <p>Bagaimana cara memastikan pengguna khususnya perempuan merasa terlindungi selama perjalanan dengan fitur darurat yang mudah diakses?</p>
+          </div>
+          <div class="hmw-card reveal">
+            <span class="hmw-tag">HMW 04</span>
+            <p>Bagaimana cara mengintegrasikan pilihan moda, rute, dan pembayaran dalam satu
+aplikasi sehingga pengguna tidak perlu berpindah-pindah platform?</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IDEATE ===== -->
+  <section id="ideate" class="section section--dark">
+    <div class="container">
+      <div class="section-eyebrow light">
+        <span class="eyebrow-dot"></span>Tahap 03 — Ideate
+      </div>
+      <h2 class="section-title light">Eksplorasi <span class="text-gradient">Solusi</span></h2>
+      <p class="section-desc light center">
+        Dari brainstorming liar hingga struktur informasi yang terorganisir — setiap ide
+        divisualisasikan dan disaring untuk menemukan pendekatan terbaik.
+      </p>
+
+      <!-- Ideate Item 1: Crazy 8's -->
+      <div class="ideate-block reveal">
+        <div class="ideate-header">
+          <div class="ideate-num">01</div>
+          <div>
+            <h3>Crazy 8's &amp; Brainstorming</h3>
+            <p>Eksplorasi cepat delapan ide dalam delapan menit untuk membuka ruang inovasi seluas mungkin.</p>
+          </div>
+        </div>
+        <div class="figma-block">
+          <div class="figma-label">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="#00B4D8"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.3"/></svg>
+            Crazy 8's Board — Figma
+          </div>
+          <div class="figma-wrapper">
+            <!-- EMBED FIGMA: Crazy 8's & Brainstorming -->
+            <iframe
+              style="border: 1px solid rgba(0,180,216,0.2);"
+              width="800"
+              height="450"
+              src="https://embed.figma.com/design/zfvF3ajqCzy3h1VwJc4WWf/Untitled?node-id=6-3&embed-host=share"
+              allowfullscreen
+              loading="lazy"
+              title="Crazy 8 Brainstorming"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ideate Item 2: Low-Fi -->
+      <div class="ideate-block reveal">
+        <div class="ideate-header">
+          <div class="ideate-num">02</div>
+          <div>
+            <h3>Low-Fidelity Sketches</h3>
+            <p>Sketsa kasar yang cepat untuk memvalidasi layout dan navigasi sebelum masuk ke desain detail.</p>
+          </div>
+        </div>
+        <div class="figma-block">
+          <div class="figma-label">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="#00B4D8"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.3"/></svg>
+            Low-Fi Sketches — Figma
+          </div>
+          <div class="figma-wrapper">
+            <!-- EMBED FIGMA: Low-Fidelity Sketches -->
+            <iframe
+              style="border: 1px solid rgba(0,180,216,0.2);"
+              width="800"
+              height="450"
+              src="https://embed.figma.com/design/zfvF3ajqCzy3h1VwJc4WWf/Untitled?node-id=6-4&embed-host=share"
+              allowfullscreen
+              loading="lazy"
+              title="Low-Fidelity Sketches"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ideate Item 3: User Flow -->
+      <div class="ideate-block reveal">
+        <div class="ideate-header">
+          <div class="ideate-num">03</div>
+          <div>
+            <h3>User Flow</h3>
+            <p>Peta alur lengkap yang menggambarkan setiap langkah perjalanan pengguna dari buka aplikasi hingga selesai memesan.</p>
+          </div>
+        </div>
+        <div class="figma-block">
+          <div class="figma-label">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="#00B4D8"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.3"/></svg>
+            User Flow Diagram — Figma
+          </div>
+          <div class="figma-wrapper">
+            <!-- EMBED FIGMA: User Flow -->
+            <iframe
+              style="border: 1px solid rgba(0,180,216,0.2);"
+              width="800"
+              height="450"
+              src="https://embed.figma.com/design/zfvF3ajqCzy3h1VwJc4WWf/Untitled?node-id=6-7&embed-host=share"
+              allowfullscreen
+              loading="lazy"
+              title="User Flow"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ideate Item 4: IA -->
+      <div class="ideate-block reveal">
+        <div class="ideate-header">
+          <div class="ideate-num">04</div>
+          <div>
+            <h3>Information Architecture</h3>
+            <p>Struktur hierarki konten dan navigasi yang memastikan pengguna selalu tahu di mana mereka berada.</p>
+          </div>
+        </div>
+        <div class="figma-block">
+          <div class="figma-label">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="#00B4D8"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.3"/></svg>
+            Information Architecture — Figma
+          </div>
+          <div class="figma-wrapper">
+            <!-- EMBED FIGMA: Information Architecture -->
+            <iframe
+              style="border: 1px solid rgba(0,180,216,0.2);"
+              width="800"
+              height="450"
+              src="https://embed.figma.com/design/zfvF3ajqCzy3h1VwJc4WWf/Untitled?node-id=6-205&embed-host=share"
+              allowfullscreen
+              loading="lazy"
+              title="Information Architecture"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PROTOTYPE ===== -->
+  <section id="prototype" class="section">
+    <div class="container">
+      <div class="section-eyebrow">
+        <span class="eyebrow-dot"></span>Tahap 04 — Prototype
+      </div>
+      <h2 class="section-title">High-Fidelity <span class="text-gradient">Prototype</span></h2>
+      <p class="section-desc center">
+        Purwarupa beresolusi tinggi yang mencerminkan tampilan dan nuansa aplikasi final,
+        lengkap dengan interaksi dan animasi yang telah didesain.
+      </p>
+
+      <div class="figma-block reveal">
+        <div class="figma-label">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="#00B4D8"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.6"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="#00B4D8" opacity="0.3"/></svg>
+          Hi-Fi Prototype — Figma Interactive
+        </div>
+        <div class="figma-wrapper">
+          <!-- EMBED FIGMA: High-Fidelity Prototype -->
+          <iframe
+            style="border: 1px solid rgba(0,180,216,0.2);"
+            width="800"
+            height="450"
+            src="https://embed.figma.com/design/Wi6BvGDimReCVXObhWFoQU/Untitled?node-id=0-1&embed-host=share"
+            allowfullscreen
+            loading="lazy"
+            title="High-Fidelity Prototype"
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="prototype-highlights">
+        <div class="ph-card glass-card reveal">
+          <div class="ph-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="#00B4D8" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Visual Design System</h4>
+          <p>Komponen yang konsisten dengan design tokens yang terdefinisi jelas.</p>
+        </div>
+        <div class="ph-card glass-card reveal">
+          <div class="ph-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="5" y="2" width="14" height="20" rx="2" stroke="#00B4D8" stroke-width="1.8"/><path d="M9 18H15" stroke="#00B4D8" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h4>Mobile-First</h4>
+          <p>Dirancang untuk layar mobile dengan navigasi yang mudah dijangkau ibu jari.</p>
+        </div>
+        <div class="ph-card glass-card reveal">
+          <div class="ph-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="#00B4D8" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Micro-interactions</h4>
+          <p>Animasi halus yang memberikan feedback visual instan pada setiap tindakan pengguna.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEST ===== -->
+  <section id="test" class="section section--dark">
+    <div class="container">
+      <div class="section-eyebrow light">
+        <span class="eyebrow-dot"></span>Tahap 05 — Test
+      </div>
+      <h2 class="section-title light">Usability <span class="text-gradient">Testing</span></h2>
+      <p class="section-desc light center">
+        Pengujian dilakukan bersama 5 partisipan menggunakan metode think-aloud protocol
+        untuk mengidentifikasi area friksi dan memvalidasi solusi desain.
+      </p>
+
+      <div class="metrics-grid">
+        <div class="metric-card glass-card reveal">
+          <div class="metric-num">92<span>%</span></div>
+          <div class="metric-label">Task Completion Rate</div>
+          <div class="metric-bar"><div class="metric-fill" style="--fill: 92%"></div></div>
+        </div>
+        <div class="metric-card glass-card reveal">
+          <div class="metric-num">4.6<span>/5</span></div>
+          <div class="metric-label">System Usability Scale</div>
+          <div class="metric-bar"><div class="metric-fill" style="--fill: 92%"></div></div>
+        </div>
+        <div class="metric-card glass-card reveal">
+          <div class="metric-num">28<span>s</span></div>
+          <div class="metric-label">Avg. Time to Order</div>
+          <div class="metric-bar"><div class="metric-fill" style="--fill: 78%"></div></div>
+        </div>
+        <div class="metric-card glass-card reveal">
+          <div class="metric-num">0<span>err</span></div>
+          <div class="metric-label">Critical Errors Found</div>
+          <div class="metric-bar"><div class="metric-fill" style="--fill: 100%"></div></div>
+        </div>
+      </div>
+
+      <div class="test-photos">
+        <div class="test-photo-card glass-card reveal">
+          <div class="photo-frame">
+            <!-- GANTI src dengan URL foto testing Anda -->
+            <img
+              src="img/Testing.jpeg"
+              alt="Usability Testing Session 1"
+              loading="lazy"
+            />
+          </div>
+          <div class="photo-caption">
+            <strong>Sesi Testing 1</strong>
+            <p>Partisipan mencoba navigasi pada menu beranda</p>
+          </div>
+        </div>
+        <div class="test-photo-card glass-card reveal">
+          <div class="photo-frame">
+            <!-- GANTI src dengan URL foto testing Anda -->
+            <img
+              src="img/Testingg.jpeg"
+              alt="Usability Testing Session 2"
+              loading="lazy"
+            />
+          </div>
+          <div class="photo-caption">
+            <strong>Sesi Testing 2</strong>
+            <p>Evaluasi alur pemesanan ojek dan pemilihan lokasi</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="findings-grid">
+        <div class="finding-card reveal">
+          <div class="finding-icon finding-icon--success">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10L8 14L16 6" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Yang Berhasil</h4>
+            <p>Semua partisipan berhasil menyelesaikan alur pemesanan tanpa bantuan moderator.</p>
+          </div>
+        </div>
+        <div class="finding-card reveal">
+          <div class="finding-icon finding-icon--warn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 6V10M10 14H10.01" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/><path d="M10 2L18 17H2L10 2Z" stroke="#FFB800" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Area Perbaikan</h4>
+            <p>Beberapa pengguna senior memerlukan ukuran font yang lebih besar.</p>
+          </div>
+        </div>
+        <div class="finding-card reveal">
+          <div class="finding-icon finding-icon--success">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10L8 14L16 6" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Feedback Positif</h4>
+            <p>Fitur tracking real-time dan notifikasi mendapat apresiasi tertinggi dari partisipan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-prism"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo" style="font-size:1.5rem; margin-bottom: 1rem;">
+            <span class="logo-dot"></span>Gojekku
+          </div>
+          <p>UI/UX Case Study — Aplikasi Ojek Online &amp; Pemesanan Tiket</p>
+          <p class="footer-credit">Dirancang dengan menggunakan Design Thinking</p>
+        </div>
+        <div class="footer-links-col">
+          <h5>Navigasi</h5>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#empathize">Empathize</a></li>
+            <li><a href="#define">Define</a></li>
+            <li><a href="#ideate">Ideate</a></li>
+            <li><a href="#prototype">Prototype</a></li>
+            <li><a href="#test">Test</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Kontak</h5>
+          <a href="mailto:aurellia0505putri@gmail.com" class="contact-link">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 6L9 11L16 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            aurellia0505putri@gmail.com
+          </a>
+          <a href="https://www.instagram.com/arxlzpt?igsh=MWExdWNubHoydGw1cQ==" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="2" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="9" r="3.5" stroke="currentColor" stroke-width="1.5"/><circle cx="13" cy="5" r="1" fill="currentColor"/></svg>
+            @arxlzpt
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Gojekku — UI/UX Case Study. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
